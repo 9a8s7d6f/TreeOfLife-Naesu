@@ -1,0 +1,124 @@
+{
+    "id": "omnibiota",
+    "name": "범생물",
+    "scientificName": "Omnibiota",
+    "rank": "최상위 분류군",
+    "description": "생물이다. ",
+    "children": [
+        {
+            "id": "life",
+            "name": "생물",
+            "scientificName": "Biota",
+            "rank": "준최상위 분류군",
+            "description": "일반적인 생물로 보이는 것.",
+            "children": [
+                {
+                    "id": "panplantae",
+                    "name": "범식물상계",
+                    "scientificName": "Panplantae",
+                    "rank": "상계",
+                    "description": "마인크래프트에서 블록으로 존재하며, 생물인 것.",
+                    "children": [
+                        {
+                            "id": "plantae",
+                            "name": "식물계",
+                            "scientificName": "Plantae",
+                            "rank": "계",
+                            "description": "식물인 것들.",
+                            "children": [
+                                {
+                                    "id": "tracheophytes",
+                                    "name": "관다발식물군",
+                                    "scientificName": "Tracheophytes",
+                                    "rank": "아계",
+                                    "description": "뿌리, 줄기, 잎으로 구성된 식물.",
+                                    "children": [
+                                        {
+                                            "id": "angiosperms",
+                                            "name": "속씨식물문",
+                                            "scientificName": "Angiosperms",
+                                            "rank": "문",
+                                            "description": "현화식물.",
+                                            "children": [
+                                                {
+                                                    "id": "herbopsida",
+                                                    "name": "초본강",
+                                                    "scientificName": "Herbopsida",
+                                                    "rank": "문",
+                                                    "description": "풀, 즉 나무가 아닌 식물.(속씨식물 중)",
+                                                    "children": [
+                                                        {
+                                                            "id": "nodiaceae",
+                                                            "name": "마디식물과",
+                                                            "scientificName": "Nodiaceae",
+                                                            "rank": "과",
+                                                            "description": "여러 마디로 이루어진 초본.",
+                                                            "children": [
+                                                                {
+                                                                    "id": "schoenus",
+                                                                    "name": "수수속",
+                                                                    "scientificName": "Schoenus",
+                                                                    "rank": "속",
+                                                                    "description": "수수류.",
+                                                                    "children": [
+                                                                        {
+                                                                            "id": "balkansugarcane",
+                                                                            "name": "발칸 사탕수수",
+                                                                            "scientificName": "Satangsusium",
+                                                                            "rank": "종",
+                                                                            "description": "학명 Schoenus Satangsusium Amond, 2026. 발칸 반도에서 기원한 자연적인 사탕수수이다. 강 유역에 서식한다. 최초발견자 아몬드, 제시자 허허허, 명명자 나알제."
+                                                                        },
+                                                                        {
+                                                                            "id": "parissugarcane",
+                                                                            "name": "파리 사탕수수",
+                                                                            "scientificName": "Lutetianum",
+                                                                            "rank": "종",
+                                                                            "description": "학명 Schoenus Lutetianum Nakho, 2026. 파리에서 발생한 사탕수수이다. 최초발견자 모낙호."
+                                                                        }
+                                                                    ]
+                                                                }
+                                                            ]
+                                                        }
+                                                    ]
+                                                },
+                                                {
+                                                    "id": "arboropsida",
+                                                    "name": "수목강",
+                                                    "scientificName": "Arboropsida",
+                                                    "rank": "강",
+                                                    "description": "관목과 그냥 나무를 포함하는 속씨식물류",
+                                                    "children": [
+                                                    ]
+                                                }
+                
+                                            ]
+                                        }
+                
+                                    ]
+                                }
+                
+                            ]
+                        },
+                        {
+                            "id": "animal",
+                            "name": "동물계",
+                            "scientificName": "Metazoa",
+                            "rank": "계",
+                            "description": "마인크래프트에서 블록으로 존재하며, 생물인 것.",
+                            "children": [
+                
+                            ]
+                        }
+            ]
+        },
+        {
+            "id": "semi-life",
+            "name": "준생물",
+            "scientificName": "Semibiota",
+            "rank": "준최상위 분류군",
+            "description": "생물로 치기에는 애매하지만 그렇다고 돌이랑 같이 엮기엔 애매한 것.",
+            "children": [
+            ]
+        }
+    ]
+}
